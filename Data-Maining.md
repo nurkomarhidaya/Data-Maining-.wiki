@@ -37,6 +37,8 @@ Data mining memiliki tiga tujuan yaitu sebagai sarana untuk menjelaskan atau exp
 
 
 # Pengenalan Data
+https://www.gramedia.com/literasi/pengertian-data/
+
 ## Pengertian Data
 ## Transkrip Pengertian Data
 ## Pentingnya Data
