@@ -34,3 +34,25 @@ Edukasi Dalam sektor edukasi, data mining membantu untuk memahami karakteristik 
 # Jadi, apa itu data mining?
 Berdasarkan uraian di atas, data mining adalah proses pengumpulan dan pengolahan data yang bertujuan untuk mengekstrak informasi penting pada data.
 Data mining memiliki tiga tujuan yaitu sebagai sarana untuk menjelaskan atau explanatory, untuk konfirmasi atau confirmatory, dan untuk eksplorasi atau exploratory. Ia juga memiliki beberapa metode seperti Association, Classification, Regression, dan Clustering.
+
+
+# Pengenalan Data
+## Pengertian Data
+## Transkrip Pengertian Data
+## Pentingnya Data
+## Data Kualitatif dan Kuantitatif
+## Data Terstruktur dan Tidak Terstruktur
+## Numerik dan Kategorikal
+## Penyajian Data dalam Tabel dan Diagram
+## Pengertian Informasi pada Pemrograman
+## Proses Data menjadi Informasi
+## Rangkuman dari Pengenalan Data dan Informasi
+## Kuis Sub-Modul Pengenalan Data dan Informasi
+## Pemprosesan Data pada Kompuer
+## Pengertian Pemrosesan Data
+## Transkrip Pengertian Pemrosesan Data
+## Bagaimana Komputer Bekerja
+## Komputer adalah Sebuah Sistem
+## Prinsip Modularitas dalam Software
+## Rangkuman dari Pemrosesan Data pada Komputer
+## Kuis Sub-modul Pemrosesan Data pada Komputer
