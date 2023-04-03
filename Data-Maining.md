@@ -56,3 +56,16 @@ Data mining memiliki tiga tujuan yaitu sebagai sarana untuk menjelaskan atau exp
 ## Prinsip Modularitas dalam Software
 ## Rangkuman dari Pemrosesan Data pada Komputer
 ## Kuis Sub-modul Pemrosesan Data pada Komputer
+
+# Database
+## Pemrosesan Data dengan Database dan SQL
+## Transkrip Pemrosesan Data dengan Database dan SQL
+## Pengenalan Database
+## Pengenalan SQL
+## Studi Kasus Pemrosesan Data
+## Membuat Tabel pada MySQL
+## Menyisipkan Data Tabel pada MySQL
+## Memperbarui Data pada MySQL
+## Menghapus Data Tabel pada MySQL
+## Rangkuman dari Database
+## Kuis Sub-modul Pemrosesan Data pada MySQL
