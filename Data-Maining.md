@@ -69,3 +69,9 @@ Data mining memiliki tiga tujuan yaitu sebagai sarana untuk menjelaskan atau exp
 ## Menghapus Data Tabel pada MySQL
 ## Rangkuman dari Database
 ## Kuis Sub-modul Pemrosesan Data pada MySQL
+
+# PENUTUP
+## Kesimpulan
+## Transkrip Kesimpulan
+## Rangkuman Kelas
+## Ujian Akhir
